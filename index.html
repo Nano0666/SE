@@ -4,19 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <title>NEFER EPC Security Live</title>
-  
+
   <!-- ربط ملف التثبيت -->
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#0f1523">
-  
+
   <!-- دعم أجهزة أبل (الآيفون والآيباد) -->
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="NEFER EPC Security Live">
-  <!-- بدّل رابط الأيقونة ده بلوجو NEFER EPC -->
+  <!-- بدّل الرابط بلوجو NEFER EPC -->
   <link rel="apple-touch-icon" href="رابط_لوجو_NEFER_EPC.png">
 
   <style>
+    /* إزالة أي هوامش وجعل الصفحة تملأ الشاشة بالكامل */
     body, html {
       margin: 0;
       padding: 0;
@@ -25,13 +26,16 @@
       overflow: hidden;
       background-color: #0f1523;
     }
+
+    /* تنسيق الفريم ليأخذ حجم الشاشة 100% */
     iframe {
       position: fixed;
-      top: -36px;
+      top: 0;
       left: 0;
       width: 100%;
-      height: calc(100% + 36px);
+      height: 100%;
       border: none;
+      -webkit-overflow-scrolling: touch;
     }
   </style>
 </head>
